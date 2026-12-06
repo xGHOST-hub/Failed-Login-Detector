@@ -1,0 +1,10 @@
+2026-12-06 10:00:01 Successful login from 192.168.1.5 user=admin
+2026-12-06 10:01:10 Failed login from 10.0.0.9 user=root
+2026-12-06 10:01:20 Failed login from 10.0.0.9 user=admin
+2026-12-06 10:01:28 Failed login from 10.0.0.9 user=test
+2026-12-06 10:01:35 Failed login from 10.0.0.9 user=oracle
+2026-12-06 10:01:41 Failed login from 10.0.0.9 user=guest
+2026-12-06 10:01:50 Failed login from 10.0.0.9 user=root
+2026-12-06 10:02:00 Failed login from 172.16.0.4 user=admin
+2026-12-06 10:15:00 Failed login from 172.16.0.4 user=admin
+2026-12-06 10:20:00 Failed login from 192.168.1.5 user=bob

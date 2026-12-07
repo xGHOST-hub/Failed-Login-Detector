@@ -2,6 +2,9 @@
 
 A Python tool that finds brute-force login attacks in log files. It has a command-line version and a Streamlit web dashboard.
 
+## Demo
+Download and watch the 60-second demo: [DemoVideo.mp4](DemoVideo.mp4)
+
 ## Features
 - Reads login logs and counts total logins and failures
 - Flags any IP with 5 or more failed logins within 2 minutes
@@ -15,7 +18,7 @@ A Python tool that finds brute-force login attacks in log files. It has a comman
 2. Download this project from GitHub.
 3. Install the packages:
 ```
-python -m pip install streamlit pandas
+python -m pip install -r requirements.txt
 ```
 
 ## How to run the dashboard

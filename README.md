@@ -5,6 +5,12 @@ A Python tool that finds brute-force login attacks in log files. It has a comman
 ## Demo
 Download and watch the 60-second demo: [DemoVideo.mp4](DemoVideo.mp4) 
 
+## Screenshots
+<img width="1282" height="329" alt="screenshot3_flagged_ips" src="https://github.com/user-attachments/assets/2ea49bc2-ca25-4e0d-a776-55dc0c9d73fd" />
+<img width="1291" height="444" alt="screenshot2_chart1" src="https://github.com/user-attachments/assets/94aa744f-d64a-452c-924e-f746f4527796" />
+<img width="1594" height="465" alt="screenshot1_summary1" src="https://github.com/user-attachments/assets/2c818d55-d34d-40ce-afc6-7850f5a2e98f" />
+
+
 ## Features
 - Reads login logs and counts total logins and failures
 - Flags any IP with 5 or more failed logins within 2 minutes

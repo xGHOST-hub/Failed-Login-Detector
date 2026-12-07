@@ -1,8 +1,5 @@
 # 🛡️ Failed Login Detector
 
-## Demo
-[▶ Watch the 60-second demo](DemoVideo.mp4)
-
 A Python tool that finds brute-force login attacks in log files. It has a command-line version and a Streamlit web dashboard.
 
 ## Features

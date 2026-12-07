@@ -1,3 +1,5 @@
+Main project file: detector.py (other files are from an earlier task)
+
 # Failed Login Detector
 
 A Python tool that reads login logs and finds brute-force and password spray attempts.
